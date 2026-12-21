@@ -25,11 +25,11 @@
     "icon": "https://sayitvid.com/favicon.ico",
     "slug": "health-and-services-api",
     "status": "down",
-    "uptime": "87.58%",
+    "uptime": "87.51%",
     "uptimeDay": "15.38%",
-    "uptimeWeek": "77.43%",
+    "uptimeWeek": "76.62%",
     "uptimeMonth": "80.97%",
-    "uptimeYear": "87.58%",
+    "uptimeYear": "87.51%",
     "time": 4809,
     "timeDay": 8037,
     "timeWeek": 6115,
@@ -62,7 +62,8 @@
       "2026-12-16": 607,
       "2026-12-15": 427,
       "2026-12-19": 12,
-      "2026-12-20": 1230
+      "2026-12-20": 1230,
+      "2026-12-21": 81
     }
   }
 ]
