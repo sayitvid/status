@@ -1,7 +1,7 @@
 url: https://sayitvid.com/api/health
-status: up
-code: 200
-responseTime: 219
-lastUpdated: 2026-12-26T22:51:40.922Z
+status: down
+code: 504
+responseTime: 15152
+lastUpdated: 2026-12-27T02:14:03.429Z
 startTime: 2026-10-10T19:45:23.557Z
 generator: Upptime <https://github.com/upptime/upptime>
