@@ -24,17 +24,17 @@
     "url": "https://sayitvid.com/api/health",
     "icon": "https://sayitvid.com/favicon.ico",
     "slug": "health-and-services-api",
-    "status": "down",
-    "uptime": "84.34%",
-    "uptimeDay": "58.35%",
+    "status": "up",
+    "uptime": "83.84%",
+    "uptimeDay": "17.78%",
     "uptimeWeek": "53.21%",
-    "uptimeMonth": "75.22%",
-    "uptimeYear": "84.34%",
-    "time": 5488,
-    "timeDay": 8519,
-    "timeWeek": 8541,
-    "timeMonth": 6857,
-    "timeYear": 5488,
+    "uptimeMonth": "73.67%",
+    "uptimeYear": "83.84%",
+    "time": 5448,
+    "timeDay": 8439,
+    "timeWeek": 8180,
+    "timeMonth": 6739,
+    "timeYear": 5448,
     "dailyMinutesDown": {
       "2026-10-26": 254,
       "2026-10-29": 432,
@@ -71,7 +71,7 @@
       "2026-12-26": 524,
       "2026-12-27": 609,
       "2026-12-28": 799,
-      "2026-12-29": 124
+      "2026-12-29": 805
     }
   }
 ]
